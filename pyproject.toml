@@ -1,0 +1,9 @@
+[project]
+name = "mmpga"
+version = "0.1.0"
+description = "Make Motion Planning Great Again: a robot tidies a scanned apartment in MuJoCo, with no learning"
+requires-python = ">=3.11,<3.14"
+dependencies = ["mujoco==4.2.0", "numpy", "numba", "scipy", "pillow", "scikit-image"]
+
+[tool.uv]
+package = false
