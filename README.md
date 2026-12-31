@@ -27,6 +27,12 @@ Each one plans from scratch and writes `demo.npz`, which `uv run replay.py demo.
 
 Linux or macOS. No GPU needed; more CPU cores help.
 
+## Robot
+
+Claude designed the robot. `cad/` has it as STEP files (`robot.step` is the whole robot, the right arm is a mirror of the left), with `parts.csv` listing what to make and what to buy. `uv run robot_cad.py` rebuilds them from the sizes in `robot.py` and `hand.py`.
+
+It has only run in simulation. Nobody has built it yet.
+
 ## Notes
 
 - The input is not RGB yet: the planner reads exact object poses from the simulator.

@@ -1,0 +1,71 @@
+part,number,"made of, or what to buy",kg each
+robot|cover,1,pla,0.708
+robot|light,1,pla,0.017
+robot|deck,1,alu,3.779
+robot|tray,1,alu,0.462
+robot|tray-mat,1,"silicone mat 1.2 mm, so that nothing slides",0.120
+robot|ballast-1,1,steel,47.355
+robot|ballast-2,1,steel,8.780
+robot|ballast-3,1,steel,8.780
+robot|floor,1,alu,1.478
+robot|cross-beam-front,1,alu,0.438
+robot|cross-beam-rear,1,alu,0.438
+robot|steering-seat-1,1,alu,0.169
+robot|steering-motor-1,4,"RobStride 02, steers",0.405
+robot|steering-seat-2,1,alu,0.169
+robot|steering-seat-3,1,alu,0.169
+robot|steering-seat-4,1,alu,0.169
+robot|battery,1,"battery 48 V 30 Ah, LiFePO4",9.600
+robot|computer,1,computer with a GPU (Jetson AGX Orin class),1.600
+robot|vacuum-pump,1,"vacuum pump 24 V, 60 kPa, 12 l/min, with 2 valves for each cup",1.300
+robot|power,1,converters 48/24/12 V and the emergency stop's relay,0.900
+robot|mast,1,alu,5.738
+robot|mast-foot,1,alu,0.326
+robot|rail-left,2,"linear rail 12 mm, 1.4 m, with 2 blocks",0.620
+robot|belt,1,"toothed belt 20 mm, 5 mm pitch, steel cords",0.120
+robot|lift-motor,1,"RobStride 03, drives the belt through 5:1",0.880
+robot|spring,1,"constant-force springs, 2 x 110 N, take the arms' weight",1.600
+robot|mast-cap,1,pla,0.050
+robot|camera-head,1,"stereo depth camera, 90 x 25 x 25 mm (RealSense D435 class): wider, and the folded arms run into it with the lift up",0.070
+robot|stop,1,emergency stop,0.050
+fork|fork,4,alu,0.119
+fork|bearing,4,crossed-roller bearing 60 mm,0.160
+wheel|tyre,4,silicone,0.117
+wheel|hub-motor,4,"hub motor 14 Nm, inside the wheel",0.420
+carriage|back,1,alu,0.647
+carriage|shelf,1,alu,2.742
+carriage|rib-left,1,alu,0.024
+carriage|rib-right,1,alu,0.024
+mount|motor,2,"RobStride 04, yaw",1.420
+mount|collar,2,alu,0.061
+yaw|turntable,2,alu,0.141
+yaw|motor,2,"RobStride 04, shoulder",1.420
+yaw|cradle,2,alu,0.130
+upper|hub,2,alu,0.367
+upper|tube,2,alu,0.303
+upper|elbow-seat,2,alu,0.091
+upper|motor,2,"RobStride 03, elbow",0.880
+fore|hub,2,alu,0.196
+fore|tube,2,alu,0.260
+fore|wrist-seat,2,alu,0.047
+fore|motor,2,"RobStride 06, wrist",0.621
+wrist|motor,2,"RobStride 06, bend",0.621
+wrist|seat,2,alu,0.065
+bend|fork,2,alu,0.095
+hand|motor,2,"RobStride 02, turns the hand",0.405
+hand|collar,2,alu,0.019
+hand-palm|housing,2,alu,0.347
+hand-palm|jaw-motor,2,"RobStride 05, both jaws through a pinion and two racks",0.191
+hand-palm|rail-1,4,"linear rail 5 mm, 200 mm, with a block for each jaw",0.020
+hand-palm|rod-guide,2,pom,0.059
+finger-a|jaw,2,alu,0.062
+finger-a|tip,2,steel,0.015
+finger-a|pad,4,"silicone pad 1.2 mm, glued",0.004
+finger-b|jaw,2,alu,0.062
+finger-b|tip,2,steel,0.015
+finger-a|port-1,8,"vacuum port with a soft lip 10 mm, glued into the tip of the jaw",0.001
+finger-a|port-hose-1,6,"vacuum hose 3.2 x 2 mm: the outer two ports ahead, the middle one, the one at the edge",0.001
+finger-rod|rod,2,alu,0.045
+finger-sleeve|half-sleeve,2,alu,0.037
+finger-tilt|hinge,2,pom,0.004
+finger-tilt|cup,2,"bellows cup 72 mm with a lip of soft foam and a 30 mm one inside, silicone, each its own hose",0.032
